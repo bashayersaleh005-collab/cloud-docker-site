@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Cloud Lab | Docker Hosting</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <div class="shell nav">
+    <a class="brand" href="#top">Cloud<span>Lab</span></a>
+    <nav aria-label="Main navigation"><a href="#about">About</a><a href="#workflow">Workflow</a></nav>
+  </div>
+</header>
+<main id="top">
+  <section class="hero shell" id="about">
+    <div>
+      <p class="eyebrow">CLOUD COMPUTING / CONTAINER HOSTING</p>
+      <h1>Build locally.<br><span>Run anywhere.</span></h1>
+      <p>A lightweight static website packaged as a Docker image, served by Nginx and ready for deployment on Render.</p>
+      <a class="button" href="#workflow">Explore the workflow &rarr;</a>
+    </div>
+    <div class="terminal" aria-label="Docker build and run examples">
+      <div class="termbar"><i></i><i></i><i></i><span>Docker commands</span></div>
+      <pre><span># Build an image</span>
+docker build -t cloud-lab .
+ 
+<span># Run a container</span>
+docker run -p 8080:80 cloud-lab
+ 
+<span># Open the website</span>
+http://localhost:8080</pre>
+    </div>
+  </section>
+  <section class="shell workflow" id="workflow">
+    <h2>From source code to the cloud</h2>
+    <div class="steps">
+      <article><strong>01</strong><h3>Build</h3><p>Package the website and Nginx into a portable Docker image.</p></article>
+      <article><strong>02</strong><h3>Push</h3><p>Publish the versioned image to Docker Hub, a container registry.</p></article>
+      <article><strong>03</strong><h3>Deploy</h3><p>Run the published image on Render as a web service.</p></article>
+    </div>
+  </section>
+</main>
+<footer><div class="shell">Cloud Computing Hosting Project <span>HTML · CSS · Docker · Nginx</span></div></footer>
+</body>
+</html>
